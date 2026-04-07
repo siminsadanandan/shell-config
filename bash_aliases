@@ -134,7 +134,7 @@ function pid_pods_in_namespace () {
         if [[ "$podqos" == "Burstable" ]]; then
             cat /sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod${escaped_uid}.slice/*/cgroup.procs
         elif [[ "$podqos" == "Guaranteed" ]]; then
-            cat /sys/fs/cgroup/kubepods.slice/kubepods-guaranteed.slice/kubepods-guaranteed-pod${escaped_uid}.slice/*/cgroup.procs 
+            cat /sys/fs/cgroup/kubepods.slice/kubepods-pod${escaped_uid}.slice/*/cgroup.procs 
         fi
     done
 }
