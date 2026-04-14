@@ -90,7 +90,7 @@ function exec_pod () {
        echo "Pod not found"
     else 
        echo "*To undo this action you have to type exit to exit out of the pod shell"
-       sudo KUBECONFIG=/root/.kube/k3s.yaml /usr/local/bin/k3s kubectl exec -it -n $namespace $podname -- bash || sudo KUBECONFIG=/home/k3s/.kube/k3s.yaml /usr/local/bin/k3s kubectl exec -it -n $namespace $podname -- sh
+       sudo KUBECONFIG=/root/.kube/k3s.yaml /usr/local/bin/k3s kubectl exec -it -n $namespace $podname -- bash || sudo KUBECONFIG=/root/.kube/k3s.yaml /usr/local/bin/k3s kubectl exec -it -n $namespace $podname -- sh
     fi
 }
 
